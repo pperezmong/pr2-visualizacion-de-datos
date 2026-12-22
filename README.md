@@ -4,7 +4,8 @@ Visualización interactiva sobre las diferencias de salud entre mujeres y hombre
 
 **Ver la visualización: https://pperezmong.github.io/pr2-visualizacion-de-datos/**
 
-Parte 2 de la Práctica de Visualización de datos (M2.859), Máster universitario en Ciencia de datos, UOC. Autora: Paula Pérez Monge.
+Parte 2 de la Práctica de Visualización de datos (M2.859), Máster universitario en Ciencia de datos, UOC. 
+Autora: Paula Pérez Monge.
 
 ## Resultados
 
