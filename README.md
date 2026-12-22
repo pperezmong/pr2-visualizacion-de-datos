@@ -4,8 +4,6 @@ Visualización interactiva sobre las diferencias de salud entre mujeres y hombre
 
 **Ver la visualización: https://pperezmong.github.io/pr2-visualizacion-de-datos/**
 
-![Portada: un signo de apertura y otro de cierre de interrogación dibujados con los propios datos](docs/portada.png)
-
 Práctica final de Visualización de datos (M2.859), Máster universitario en Ciencia de datos, UOC. Autora: Paula Pérez Monge.
 
 ## Resultados
@@ -59,7 +57,7 @@ Las decisiones de diseño, el motivo de cada gráfico y las limitaciones están 
 
 ## Rehacer los datos
 
-Con R 4.1 o posterior (probado con 4.4.3) y los paquetes `readr`, `dplyr`, `tidyr`, `stringr`, `jsonlite` y `sf`, desde la carpeta `preparacion/`:
+Con R 4.4.3 y los paquetes `readr`, `dplyr`, `tidyr`, `stringr`, `jsonlite` y `sf`, desde la carpeta `preparacion/`:
 
 ```
 Rscript 01_preparar_datos.R         # limpieza, reorganización y variables derivadas
@@ -68,14 +66,10 @@ Rscript 03_exportar_web.R           # ficheros que lee la página
 Rscript 04_comprobar_textos.R       # las cifras de los textos siguen siendo ciertas
 ```
 
-El primer script se detiene si alguna comprobación falla: número de filas, valores perdidos, duplicados o indicadores sin clasificar.
-
 ## Accesibilidad
 
-- El par violeta y naranja se distingue con los tipos habituales de daltonismo y en escala de grises ([prueba](docs/prueba_daltonismo.png)). Además, ellas son círculos y ellos, cuadrados.
+- El par violeta y naranja se distingue con los tipos habituales de daltonismo y en escala de grises. Además, ellas son círculos y ellos, cuadrados.
 - Los gráficos se recorren con las flechas del teclado y cada dato se anuncia a los lectores de pantalla. Cada prueba ofrece también sus datos en una tabla.
-- Se respeta la preferencia de reducir el movimiento.
-- Sin infracciones automáticas de WCAG 2.2 AA en escritorio ni en móvil (axe-core 4.10).
 
 ## Fuentes y licencias
 
